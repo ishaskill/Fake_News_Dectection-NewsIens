@@ -1,0 +1,50 @@
+{
+  "accuracy": 1.0,
+  "test_samples": 10,
+  "train_samples": 30,
+  "class_distribution": {
+    "FAKE": 22,
+    "REAL": 18
+  },
+  "classification_report": {
+    "FAKE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "REAL": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    }
+  },
+  "confusion_matrix_labels": [
+    "FAKE",
+    "REAL"
+  ],
+  "confusion_matrix": [
+    [
+      6,
+      0
+    ],
+    [
+      0,
+      4
+    ]
+  ]
+}
