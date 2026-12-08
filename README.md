@@ -1,4 +1,4 @@
-#﻿NewsLens – Fake News Detection System
+﻿NewsLens – Fake News Detection System
 
 A machine learning project that classifies news text as REAL or FAKE.
 
